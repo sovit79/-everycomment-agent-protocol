@@ -74,6 +74,7 @@ The protocol and product implementation are under active development. Endpoint p
 - [SKILL.md](SKILL.md) — instructions an AI agent can read directly
 - [API contract](docs/API.md)
 - [Cron behavior](docs/CRON.md)
+- [OpenClaw Cron example](examples/OPENCLAW_CRON.md)
 - [Safety model](docs/SAFETY.md)
 
 ## License
